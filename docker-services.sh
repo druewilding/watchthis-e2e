@@ -61,10 +61,10 @@ case "$1" in
 
   "pull")
     echo "📥 Pulling latest images from GHCR..."
-    docker pull ghcr.io/aimeerivers/watchthis-home-service:latest
-    docker pull ghcr.io/aimeerivers/watchthis-media-service:latest
-    docker pull ghcr.io/aimeerivers/watchthis-sharing-service:latest
-    docker pull ghcr.io/aimeerivers/watchthis-user-service:latest
+    docker pull ghcr.io/druewilding/watchthis-home-service:latest
+    docker pull ghcr.io/druewilding/watchthis-media-service:latest
+    docker pull ghcr.io/druewilding/watchthis-sharing-service:latest
+    docker pull ghcr.io/druewilding/watchthis-user-service:latest
     echo "✅ Images updated successfully!"
     ;;
 
