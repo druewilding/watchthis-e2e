@@ -24,7 +24,7 @@ services:
 
   # WatchThis Home Service
   watchthis-home-service:
-    image: ghcr.io/aimeerivers/watchthis-home-service:latest
+    image: ghcr.io/druewilding/watchthis-home-service:latest
     container_name: watchthis-home-service
     restart: unless-stopped
     ports:
@@ -48,7 +48,7 @@ services:
 
   # WatchThis Media Service
   watchthis-media-service:
-    image: ghcr.io/aimeerivers/watchthis-media-service:latest
+    image: ghcr.io/druewilding/watchthis-media-service:latest
     container_name: watchthis-media-service
     restart: unless-stopped
     ports:
@@ -78,7 +78,7 @@ services:
 
   # WatchThis Sharing Service
   watchthis-sharing-service:
-    image: ghcr.io/aimeerivers/watchthis-sharing-service:latest
+    image: ghcr.io/druewilding/watchthis-sharing-service:latest
     container_name: watchthis-sharing-service
     restart: unless-stopped
     ports:
@@ -110,7 +110,7 @@ services:
 
   # WatchThis User Service
   watchthis-user-service:
-    image: ghcr.io/aimeerivers/watchthis-user-service:latest
+    image: ghcr.io/druewilding/watchthis-user-service:latest
     container_name: watchthis-user-service
     restart: unless-stopped
     ports:

@@ -177,10 +177,10 @@ npm run cucumber -- --tags "@user-service"
 
 The services are published as Docker images to GitHub Container Registry:
 
-- **watchthis-home-service**: `ghcr.io/aimeerivers/watchthis-home-service:latest`
-- **watchthis-user-service**: `ghcr.io/aimeerivers/watchthis-user-service:latest`
-- **watchthis-media-service**: `ghcr.io/aimeerivers/watchthis-media-service:latest`
-- **watchthis-sharing-service**: `ghcr.io/aimeerivers/watchthis-sharing-service:latest`
+- **watchthis-home-service**: `ghcr.io/druewilding/watchthis-home-service:latest`
+- **watchthis-user-service**: `ghcr.io/druewilding/watchthis-user-service:latest`
+- **watchthis-media-service**: `ghcr.io/druewilding/watchthis-media-service:latest`
+- **watchthis-sharing-service**: `ghcr.io/druewilding/watchthis-sharing-service:latest`
 
 These images are automatically built and published when changes are merged to the main branch of each service repository.
 
